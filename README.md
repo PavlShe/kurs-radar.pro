@@ -1,6 +1,6 @@
 # Цены на онлайн-курсы в России
 
-Открытый индекс цен [kurs-radar.pro](https://kurs-radar.pro/) — сравнения онлайн-курсов по цене и условиям. **Данные на 7 декабря 2026:** 934 курсов 24 онлайн-школ. Файлы обновляются автоматически раз в сутки.
+Открытый индекс цен [kurs-radar.pro](https://kurs-radar.pro/) — сравнения онлайн-курсов по цене и условиям. **Данные на 8 декабря 2026:** 935 курсов 24 онлайн-школ. Файлы обновляются автоматически раз в сутки.
 
 Таблицы с прямыми ссылками на каждый курс: [https://pavlshe.github.io/kurs-radar.pro/](https://pavlshe.github.io/kurs-radar.pro/) · тот же датасет на [Kaggle](https://www.kaggle.com/datasets/pablosheshkovic/online-course-prices-in-russia-kurs-radar-pro) и [Hugging Face](https://huggingface.co/datasets/Pavlshshk/online-course-prices-russia)
 
@@ -11,7 +11,7 @@
 | Направление | Курсов | Школ | Весь курс от | Медиана | До |
 |---|---|---|---|---|---|
 | [Бакалавриат онлайн](https://kurs-radar.pro/bakalavriat-onlajn.html) | 141 | 1 | 315 000 ₽ | 315 000 ₽ | 2 475 000 ₽ |
-| [Психология и психотерапия](https://kurs-radar.pro/kursy-psihologa.html) | 78 | 6 | 4 800 ₽ | 71 898 ₽ | 300 000 ₽ |
+| [Психология и психотерапия](https://kurs-radar.pro/kursy-psihologa.html) | 79 | 6 | 4 800 ₽ | 72 000 ₽ | 300 000 ₽ |
 | [Бухгалтерия и налоги](https://kurs-radar.pro/kursy-buhgalteriya.html) | 50 | 4 | 3 700 ₽ | 49 550 ₽ | 279 000 ₽ |
 | [MBA онлайн](https://kurs-radar.pro/mba-onlajn.html) | 46 | 2 | 199 000 ₽ | 479 000 ₽ | 1 580 000 ₽ |
 | [Магистратура онлайн](https://kurs-radar.pro/magistratura-onlajn.html) | 42 | 1 | 180 000 ₽ | 225 000 ₽ | 900 000 ₽ |
@@ -77,7 +77,7 @@
 | ProductStar | 17 | 10 | 63 000 ₽ | 78 926 ₽ |
 | XYZ School | 15 | 4 | 33 000 ₽ | 200 000 ₽ |
 | Skysmart | 15 | 9 | 73 920 ₽ | 73 920 ₽ |
-| Smart | 11 | 1 | 39 900 ₽ | 214 900 ₽ |
+| Smart | 12 | 1 | 39 900 ₽ | 217 450 ₽ |
 | Вебиум | 10 | 8 | — | — |
 | Хекслет | 8 | 6 | 45 000 ₽ | 85 000 ₽ |
 | Karpov.Courses | 6 | 3 | 89 000 ₽ | 121 948 ₽ |
@@ -91,7 +91,7 @@
 
 | Файл | Что внутри |
 |---|---|
-| `data/courses.csv` | все 934 курсов: школа, направление, платёж, срок рассрочки, цена всего курса, цена часа, срок, документ, гарантия, ссылка |
+| `data/courses.csv` | все 935 курсов: школа, направление, платёж, срок рассрочки, цена всего курса, цена часа, срок, документ, гарантия, ссылка |
 | `data/directions.csv` | направления: число курсов и школ, цена всего курса от / медиана / до |
 | `data/schools.csv` | школы: число курсов и направлений, цена всего курса от и медиана |
 | `data/history/prices_daily.csv` | цены по дням с 10 ноября 2026: платёж, цена всего курса, зачёркнутая цена школы |
@@ -112,7 +112,7 @@
 
 ## In English
 
-Open daily price index of online courses in Russia from [kurs-radar.pro](https://kurs-radar.pro/): 934 courses from 24 online schools — IT and other professions, EGE/OGE exam prep, English, online degrees. For each course: full course price (one-off payment or installment total), monthly payment, price per hour of instruction, duration, certificate, job guarantee. Prices in RUB, data as of 2026-12-07, history since 2026-11-10. Only schools with an affiliate program are listed.
+Open daily price index of online courses in Russia from [kurs-radar.pro](https://kurs-radar.pro/): 935 courses from 24 online schools — IT and other professions, EGE/OGE exam prep, English, online degrees. For each course: full course price (one-off payment or installment total), monthly payment, price per hour of instruction, duration, certificate, job guarantee. Prices in RUB, data as of 2026-12-08, history since 2026-11-10. Only schools with an affiliate program are listed.
 
 ## Лицензия
 
