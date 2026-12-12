@@ -1,6 +1,6 @@
 # Цены на онлайн-курсы в России
 
-Открытый индекс цен [kurs-radar.pro](https://kurs-radar.pro/) — сравнения онлайн-курсов по цене и условиям. **Данные на 11 декабря 2026:** 935 курсов 24 онлайн-школ. Файлы обновляются автоматически раз в сутки.
+Открытый индекс цен [kurs-radar.pro](https://kurs-radar.pro/) — сравнения онлайн-курсов по цене и условиям. **Данные на 12 декабря 2026:** 935 курсов 24 онлайн-школ. Файлы обновляются автоматически раз в сутки.
 
 Таблицы с прямыми ссылками на каждый курс: [https://pavlshe.github.io/kurs-radar.pro/](https://pavlshe.github.io/kurs-radar.pro/) · тот же датасет на [Kaggle](https://www.kaggle.com/datasets/pablosheshkovic/online-course-prices-in-russia-kurs-radar-pro) и [Hugging Face](https://huggingface.co/datasets/Pavlshshk/online-course-prices-russia)
 
@@ -16,18 +16,18 @@
 | [MBA онлайн](https://kurs-radar.pro/mba-onlajn.html) | 46 | 2 | 199 000 ₽ | 479 000 ₽ | 1 580 000 ₽ |
 | [Магистратура онлайн](https://kurs-radar.pro/magistratura-onlajn.html) | 42 | 1 | 180 000 ₽ | 225 000 ₽ | 900 000 ₽ |
 | [HR и управление персоналом](https://kurs-radar.pro/kursy-hr.html) | 40 | 4 | 4 800 ₽ | 60 458 ₽ | 279 000 ₽ |
-| [Моушн-дизайн и 3D](https://kurs-radar.pro/kursy-motion-3d.html) | 38 | 7 | 18 018 ₽ | 142 850 ₽ | 514 000 ₽ |
+| [Моушн-дизайн и 3D](https://kurs-radar.pro/kursy-motion-3d.html) | 38 | 7 | 18 018 ₽ | 138 254 ₽ | 514 000 ₽ |
 | [Финансы: аналитика и управление](https://kurs-radar.pro/kursy-finansovyj-analitik.html) | 36 | 5 | 4 800 ₽ | 85 800 ₽ | 219 000 ₽ |
-| [Дизайн интерьера и ландшафта](https://kurs-radar.pro/kursy-dizajn-interera.html) | 34 | 7 | 32 130 ₽ | 93 672 ₽ | 264 957 ₽ |
+| [Дизайн интерьера и ландшафта](https://kurs-radar.pro/kursy-dizajn-interera.html) | 34 | 7 | 29 835 ₽ | 93 672 ₽ | 264 957 ₽ |
 | [Маркетплейсы](https://kurs-radar.pro/kursy-marketplejsy.html) | 33 | 5 | 28 002 ₽ | 63 076 ₽ | 152 424 ₽ |
 | [Колледж онлайн (СПО)](https://kurs-radar.pro/kolledzh-onlajn.html) | 33 | 1 | 90 000 ₽ | 268 333 ₽ | 1 456 667 ₽ |
 | [Разработка игр](https://kurs-radar.pro/kursy-razrabotka-igr.html) | 25 | 7 | 30 336 ₽ | 128 464 ₽ | 252 000 ₽ |
-| [Продакт-менеджмент](https://kurs-radar.pro/kursy-product-manager.html) | 21 | 9 | 35 000 ₽ | 98 000 ₽ | 167 760 ₽ |
+| [Продакт-менеджмент](https://kurs-radar.pro/kursy-product-manager.html) | 21 | 9 | 32 500 ₽ | 92 114 ₽ | 167 760 ₽ |
 | [Тестирование (QA)](https://kurs-radar.pro/kursy-testirovshchik.html) | 19 | 8 | 41 124 ₽ | 95 760 ₽ | 171 864 ₽ |
 | [Аналитик данных](https://kurs-radar.pro/kursy-analitik-dannyh.html) | 18 | 10 | 45 900 ₽ | 102 100 ₽ | 181 104 ₽ |
 | [Проджект-менеджмент](https://kurs-radar.pro/kursy-project-manager.html) | 17 | 8 | 8 900 ₽ | 92 900 ₽ | 132 300 ₽ |
-| [Графический дизайн](https://kurs-radar.pro/kursy-graficheskij-dizajn.html) | 16 | 8 | 33 000 ₽ | 114 262 ₽ | 184 500 ₽ |
-| [UX/UI-дизайн](https://kurs-radar.pro/kursy-ux-ui-dizajn.html) | 16 | 7 | 43 400 ₽ | 119 293 ₽ | 181 567 ₽ |
+| [Графический дизайн](https://kurs-radar.pro/kursy-graficheskij-dizajn.html) | 16 | 8 | 32 500 ₽ | 114 262 ₽ | 172 200 ₽ |
+| [UX/UI-дизайн](https://kurs-radar.pro/kursy-ux-ui-dizajn.html) | 16 | 7 | 40 300 ₽ | 119 293 ₽ | 181 567 ₽ |
 | [Интернет-маркетинг и SEO](https://kurs-radar.pro/kursy-internet-marketing.html) | 16 | 6 | 45 900 ₽ | 82 295 ₽ | 134 856 ₽ |
 | [Python-разработка](https://kurs-radar.pro/kursy-python.html) | 15 | 8 | 30 000 ₽ | 85 000 ₽ | 158 760 ₽ |
 | [Системный и бизнес-аналитик](https://kurs-radar.pro/kursy-sistemnyj-analitik.html) | 15 | 8 | 45 900 ₽ | 105 679 ₽ | 219 000 ₽ |
@@ -71,7 +71,7 @@
 | GeekBrains | 30 | 21 | 58 644 ₽ | 140 400 ₽ |
 | SF Education | 26 | 8 | 8 085 ₽ | 65 996 ₽ |
 | 100балльный репетитор | 25 | 13 | 8 890 ₽ | 8 890 ₽ |
-| Bang Bang Education | 22 | 5 | 32 130 ₽ | 119 888 ₽ |
+| Bang Bang Education | 22 | 5 | 29 835 ₽ | 120 412 ₽ |
 | Skillfactory | 22 | 15 | 86 364 ₽ | 132 570 ₽ |
 | Умскул | 17 | 13 | 27 075 ₽ | 33 510 ₽ |
 | ProductStar | 17 | 10 | 62 877 ₽ | 67 651 ₽ |
@@ -112,7 +112,7 @@
 
 ## In English
 
-Open daily price index of online courses in Russia from [kurs-radar.pro](https://kurs-radar.pro/): 935 courses from 24 online schools — IT and other professions, EGE/OGE exam prep, English, online degrees. For each course: full course price (one-off payment or installment total), monthly payment, price per hour of instruction, duration, certificate, job guarantee. Prices in RUB, data as of 2026-12-11, history since 2026-11-10. Only schools with an affiliate program are listed.
+Open daily price index of online courses in Russia from [kurs-radar.pro](https://kurs-radar.pro/): 935 courses from 24 online schools — IT and other professions, EGE/OGE exam prep, English, online degrees. For each course: full course price (one-off payment or installment total), monthly payment, price per hour of instruction, duration, certificate, job guarantee. Prices in RUB, data as of 2026-12-12, history since 2026-11-10. Only schools with an affiliate program are listed.
 
 ## Лицензия
 
