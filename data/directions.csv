@@ -1,12 +1,12 @@
 direction,courses,schools,course_total_min_rub,course_total_median_rub,course_total_max_rub,page
 Бакалавриат онлайн,141,1,315000,315000,2475000,https://kurs-radar.pro/bakalavriat-onlajn.html
 Психология и психотерапия,79,6,4800,72000,300000,https://kurs-radar.pro/kursy-psihologa.html
-Бухгалтерия и налоги,50,4,3700,49900,279000,https://kurs-radar.pro/kursy-buhgalteriya.html
+Бухгалтерия и налоги,49,4,3700,49900,279000,https://kurs-radar.pro/kursy-buhgalteriya.html
 MBA онлайн,46,2,199000,479000,1580000,https://kurs-radar.pro/mba-onlajn.html
 Магистратура онлайн,42,1,180000,225000,900000,https://kurs-radar.pro/magistratura-onlajn.html
-HR и управление персоналом,39,4,4800,59900,279000,https://kurs-radar.pro/kursy-hr.html
+HR и управление персоналом,41,4,4800,59900,279000,https://kurs-radar.pro/kursy-hr.html
+Финансы: аналитика и управление,39,5,4800,83600,219000,https://kurs-radar.pro/kursy-finansovyj-analitik.html
 Моушн-дизайн и 3D,38,7,18018,138254,514000,https://kurs-radar.pro/kursy-motion-3d.html
-Финансы: аналитика и управление,35,5,4800,87600,219000,https://kurs-radar.pro/kursy-finansovyj-analitik.html
 Дизайн интерьера и ландшафта,34,7,29835,93672,264957,https://kurs-radar.pro/kursy-dizajn-interera.html
 Маркетплейсы,33,5,28002,63076,152424,https://kurs-radar.pro/kursy-marketplejsy.html
 Колледж онлайн (СПО),33,1,90000,268333,1456667,https://kurs-radar.pro/kolledzh-onlajn.html
@@ -14,10 +14,10 @@ HR и управление персоналом,39,4,4800,59900,279000,https://k
 Продакт-менеджмент,21,9,32500,92114,167760,https://kurs-radar.pro/kursy-product-manager.html
 Тестирование (QA),19,8,41124,95760,171864,https://kurs-radar.pro/kursy-testirovshchik.html
 Аналитик данных,18,10,45900,102100,181104,https://kurs-radar.pro/kursy-analitik-dannyh.html
-Проджект-менеджмент,17,8,8900,92900,132300,https://kurs-radar.pro/kursy-project-manager.html
 Графический дизайн,16,8,32500,114262,172200,https://kurs-radar.pro/kursy-graficheskij-dizajn.html
 UX/UI-дизайн,16,7,40300,119293,181567,https://kurs-radar.pro/kursy-ux-ui-dizajn.html
 Интернет-маркетинг и SEO,16,6,45900,82295,134856,https://kurs-radar.pro/kursy-internet-marketing.html
+Проджект-менеджмент,15,8,8900,95640,132300,https://kurs-radar.pro/kursy-project-manager.html
 Python-разработка,15,8,30000,85000,158760,https://kurs-radar.pro/kursy-python.html
 Системный и бизнес-аналитик,14,8,45900,103840,219000,https://kurs-radar.pro/kursy-sistemnyj-analitik.html
 Excel и Power BI,12,5,16500,34500,53556,https://kurs-radar.pro/kursy-excel.html
