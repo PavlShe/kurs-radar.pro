@@ -1,6 +1,6 @@
 # Цены на онлайн-курсы в России
 
-Открытый индекс цен [kurs-radar.pro](https://kurs-radar.pro/) — сравнения онлайн-курсов по цене и условиям. **Данные на 18 декабря 2026:** 931 курсов 24 онлайн-школ. Файлы обновляются автоматически раз в сутки.
+Открытый индекс цен [kurs-radar.pro](https://kurs-radar.pro/) — сравнения онлайн-курсов по цене и условиям. **Данные на 19 декабря 2026:** 930 курсов 24 онлайн-школ. Файлы обновляются автоматически раз в сутки.
 
 Таблицы с прямыми ссылками на каждый курс: [https://pavlshe.github.io/kurs-radar.pro/](https://pavlshe.github.io/kurs-radar.pro/) · тот же датасет на [Kaggle](https://www.kaggle.com/datasets/pablosheshkovic/online-course-prices-in-russia-kurs-radar-pro) и [Hugging Face](https://huggingface.co/datasets/Pavlshshk/online-course-prices-russia)
 
@@ -12,15 +12,15 @@
 |---|---|---|---|---|---|
 | [Бакалавриат онлайн](https://kurs-radar.pro/bakalavriat-onlajn.html) | 141 | 1 | 315 000 ₽ | 315 000 ₽ | 2 475 000 ₽ |
 | [Психология и психотерапия](https://kurs-radar.pro/kursy-psihologa.html) | 79 | 6 | 4 800 ₽ | 72 000 ₽ | 300 000 ₽ |
-| [Бухгалтерия и налоги](https://kurs-radar.pro/kursy-buhgalteriya.html) | 50 | 4 | 3 700 ₽ | 49 900 ₽ | 279 000 ₽ |
+| [Бухгалтерия и налоги](https://kurs-radar.pro/kursy-buhgalteriya.html) | 49 | 4 | 3 700 ₽ | 49 900 ₽ | 279 000 ₽ |
 | [MBA онлайн](https://kurs-radar.pro/mba-onlajn.html) | 46 | 2 | 199 000 ₽ | 479 000 ₽ | 1 580 000 ₽ |
 | [Магистратура онлайн](https://kurs-radar.pro/magistratura-onlajn.html) | 42 | 1 | 180 000 ₽ | 225 000 ₽ | 900 000 ₽ |
 | [HR и управление персоналом](https://kurs-radar.pro/kursy-hr.html) | 41 | 4 | 4 800 ₽ | 59 900 ₽ | 279 000 ₽ |
-| [Финансы: аналитика и управление](https://kurs-radar.pro/kursy-finansovyj-analitik.html) | 38 | 5 | 4 800 ₽ | 82 036 ₽ | 219 000 ₽ |
+| [Финансы: аналитика и управление](https://kurs-radar.pro/kursy-finansovyj-analitik.html) | 39 | 5 | 4 800 ₽ | 83 600 ₽ | 219 000 ₽ |
 | [Моушн-дизайн и 3D](https://kurs-radar.pro/kursy-motion-3d.html) | 38 | 7 | 18 018 ₽ | 138 254 ₽ | 514 000 ₽ |
 | [Дизайн интерьера и ландшафта](https://kurs-radar.pro/kursy-dizajn-interera.html) | 34 | 7 | 29 835 ₽ | 93 672 ₽ | 264 957 ₽ |
+| [Маркетплейсы](https://kurs-radar.pro/kursy-marketplejsy.html) | 33 | 5 | 28 002 ₽ | 63 076 ₽ | 152 424 ₽ |
 | [Колледж онлайн (СПО)](https://kurs-radar.pro/kolledzh-onlajn.html) | 33 | 1 | 90 000 ₽ | 268 333 ₽ | 1 456 667 ₽ |
-| [Маркетплейсы](https://kurs-radar.pro/kursy-marketplejsy.html) | 32 | 5 | 28 002 ₽ | 60 860 ₽ | 152 424 ₽ |
 | [Разработка игр](https://kurs-radar.pro/kursy-razrabotka-igr.html) | 25 | 7 | 30 336 ₽ | 128 464 ₽ | 252 000 ₽ |
 | [Продакт-менеджмент](https://kurs-radar.pro/kursy-product-manager.html) | 21 | 9 | 32 500 ₽ | 92 114 ₽ | 167 760 ₽ |
 | [Тестирование (QA)](https://kurs-radar.pro/kursy-testirovshchik.html) | 18 | 8 | 41 124 ₽ | 95 430 ₽ | 171 864 ₽ |
@@ -33,11 +33,11 @@
 | [Системный и бизнес-аналитик](https://kurs-radar.pro/kursy-sistemnyj-analitik.html) | 14 | 8 | 45 900 ₽ | 103 840 ₽ | 219 000 ₽ |
 | [Excel и Power BI](https://kurs-radar.pro/kursy-excel.html) | 12 | 5 | 16 500 ₽ | 34 500 ₽ | 53 556 ₽ |
 | [DevOps и системное администрирование](https://kurs-radar.pro/kursy-devops.html) | 12 | 7 | 62 877 ₽ | 100 464 ₽ | 134 600 ₽ |
-| [Инвестиции и личные финансы](https://kurs-radar.pro/kursy-investicii.html) | 11 | 4 | 8 085 ₽ | 45 900 ₽ | 104 760 ₽ |
 | [Data Science](https://kurs-radar.pro/kursy-data-science.html) | 11 | 8 | 30 972 ₽ | 114 450 ₽ | 226 332 ₽ |
-| [SMM и трафик](https://kurs-radar.pro/kursy-smm.html) | 11 | 3 | 52 464 ₽ | 74 000 ₽ | 117 521 ₽ |
 | [Английский язык](https://kurs-radar.pro/kursy-anglijskogo-yazyka.html) | 10 | 7 | 4 490 ₽ | 27 135 ₽ | 73 920 ₽ |
+| [Инвестиции и личные финансы](https://kurs-radar.pro/kursy-investicii.html) | 10 | 4 | 8 085 ₽ | 42 358 ₽ | 104 760 ₽ |
 | [Кибербезопасность](https://kurs-radar.pro/kursy-kiberbezopasnost.html) | 10 | 8 | 23 900 ₽ | 129 444 ₽ | 178 529 ₽ |
+| [SMM и трафик](https://kurs-radar.pro/kursy-smm.html) | 10 | 3 | 52 464 ₽ | 73 200 ₽ | 117 521 ₽ |
 | [Русский язык](https://kurs-radar.pro/kursy-oge-russkij-yazyk.html) | 9 | 4 | 21 465 ₽ | 50 528 ₽ | 73 920 ₽ |
 | [Java-разработка](https://kurs-radar.pro/kursy-java.html) | 9 | 7 | 46 224 ₽ | 111 900 ₽ | 191 386 ₽ |
 | [Frontend и веб-разработка](https://kurs-radar.pro/kursy-frontend.html) | 8 | 6 | 61 956 ₽ | 82 028 ₽ | 158 760 ₽ |
@@ -63,7 +63,7 @@
 | Школа | Курсов | Направлений | Весь курс от | Медиана |
 |---|---|---|---|---|
 | МИТМ | 272 | 17 | 10 900 ₽ | 315 000 ₽ |
-| Skillbox | 127 | 27 | 8 001 ₽ | 89 808 ₽ |
+| Skillbox | 126 | 27 | 8 001 ₽ | 90 168 ₽ |
 | MBS | 115 | 15 | 3 700 ₽ | 59 900 ₽ |
 | Эдюсон | 98 | 26 | 16 500 ₽ | 81 614 ₽ |
 | Нетология | 48 | 22 | 39 900 ₽ | 101 700 ₽ |
@@ -91,7 +91,7 @@
 
 | Файл | Что внутри |
 |---|---|
-| `data/courses.csv` | все 931 курсов: школа, направление, платёж, срок рассрочки, цена всего курса, цена часа, срок, документ, гарантия, ссылка |
+| `data/courses.csv` | все 930 курсов: школа, направление, платёж, срок рассрочки, цена всего курса, цена часа, срок, документ, гарантия, ссылка |
 | `data/directions.csv` | направления: число курсов и школ, цена всего курса от / медиана / до |
 | `data/schools.csv` | школы: число курсов и направлений, цена всего курса от и медиана |
 | `data/history/prices_daily.csv` | цены по дням с 10 ноября 2026: платёж, цена всего курса, зачёркнутая цена школы |
@@ -112,7 +112,7 @@
 
 ## In English
 
-Open daily price index of online courses in Russia from [kurs-radar.pro](https://kurs-radar.pro/): 931 courses from 24 online schools — IT and other professions, EGE/OGE exam prep, English, online degrees. For each course: full course price (one-off payment or installment total), monthly payment, price per hour of instruction, duration, certificate, job guarantee. Prices in RUB, data as of 2026-12-18, history since 2026-11-10. Only schools with an affiliate program are listed.
+Open daily price index of online courses in Russia from [kurs-radar.pro](https://kurs-radar.pro/): 930 courses from 24 online schools — IT and other professions, EGE/OGE exam prep, English, online degrees. For each course: full course price (one-off payment or installment total), monthly payment, price per hour of instruction, duration, certificate, job guarantee. Prices in RUB, data as of 2026-12-19, history since 2026-11-10. Only schools with an affiliate program are listed.
 
 ## Лицензия
 
