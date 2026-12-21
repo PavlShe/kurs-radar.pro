@@ -1,34 +1,34 @@
 direction,courses,schools,course_total_min_rub,course_total_median_rub,course_total_max_rub,page
 Бакалавриат онлайн,141,1,315000,315000,2475000,https://kurs-radar.pro/bakalavriat-onlajn.html
+Бухгалтерия и налоги,50,4,3700,49900,279000,https://kurs-radar.pro/kursy-buhgalteriya.html
+MBA онлайн,46,2,199000,479000,1580000,https://kurs-radar.pro/mba-onlajn.html
 Магистратура онлайн,42,1,180000,225000,900000,https://kurs-radar.pro/magistratura-onlajn.html
-Психология и психотерапия,41,4,10900,72000,300000,https://kurs-radar.pro/kursy-psihologa.html
-Моушн-дизайн и 3D,33,6,18018,149885,514000,https://kurs-radar.pro/kursy-motion-3d.html
+HR и управление персоналом,41,4,4800,59900,279000,https://kurs-radar.pro/kursy-hr.html
+Финансы: аналитика и управление,39,5,4800,83600,219000,https://kurs-radar.pro/kursy-finansovyj-analitik.html
+Маркетплейсы,33,5,28002,63076,152424,https://kurs-radar.pro/kursy-marketplejsy.html
 Колледж онлайн (СПО),33,1,90000,268333,1456667,https://kurs-radar.pro/kolledzh-onlajn.html
+Психология и психотерапия,32,4,4800,49000,110000,https://kurs-radar.pro/kursy-psihologa.html
 Дизайн интерьера и ландшафта,32,6,32730,93672,264957,https://kurs-radar.pro/kursy-dizajn-interera.html
-Маркетплейсы,31,4,28002,66310,152424,https://kurs-radar.pro/kursy-marketplejsy.html
-Финансы: аналитика и управление,26,4,34992,90300,196000,https://kurs-radar.pro/kursy-finansovyj-analitik.html
-Разработка игр,25,7,30336,128464,252000,https://kurs-radar.pro/kursy-razrabotka-igr.html
-Бухгалтерия и налоги,24,3,8001,50602,113916,https://kurs-radar.pro/kursy-buhgalteriya.html
-HR и управление персоналом,21,3,24990,66350,175508,https://kurs-radar.pro/kursy-hr.html
-Тестирование (QA),19,8,41124,95760,171864,https://kurs-radar.pro/kursy-testirovshchik.html
-Аналитик данных,17,9,63000,105200,181104,https://kurs-radar.pro/kursy-analitik-dannyh.html
-Продакт-менеджмент,16,7,63000,119380,167760,https://kurs-radar.pro/kursy-product-manager.html
+Моушн-дизайн и 3D,26,5,18018,105524,209736,https://kurs-radar.pro/kursy-motion-3d.html
+Разработка игр,19,6,30336,117149,228168,https://kurs-radar.pro/kursy-razrabotka-igr.html
+Аналитик данных,18,10,45900,102100,181104,https://kurs-radar.pro/kursy-analitik-dannyh.html
+Продакт-менеджмент,18,8,45900,105557,167760,https://kurs-radar.pro/kursy-product-manager.html
+Проджект-менеджмент,17,8,8900,92900,132300,https://kurs-radar.pro/kursy-project-manager.html
+Тестирование (QA),17,7,41124,95100,171864,https://kurs-radar.pro/kursy-testirovshchik.html
 Python-разработка,15,8,30000,85000,158760,https://kurs-radar.pro/kursy-python.html
-Интернет-маркетинг и SEO,14,5,55776,82295,134856,https://kurs-radar.pro/kursy-internet-marketing.html
-Проджект-менеджмент,12,7,51600,102454,132300,https://kurs-radar.pro/kursy-project-manager.html
+Интернет-маркетинг и SEO,15,6,45900,75600,134856,https://kurs-radar.pro/kursy-internet-marketing.html
+Системный и бизнес-аналитик,14,8,45900,103840,219000,https://kurs-radar.pro/kursy-sistemnyj-analitik.html
+Excel и Power BI,12,5,16500,34500,53556,https://kurs-radar.pro/kursy-excel.html
 DevOps и системное администрирование,12,7,62877,100464,134600,https://kurs-radar.pro/kursy-devops.html
-Excel и Power BI,11,4,16500,34000,53556,https://kurs-radar.pro/kursy-excel.html
 Data Science,11,8,30972,114450,226332,https://kurs-radar.pro/kursy-data-science.html
-SMM и трафик,11,3,52464,74000,117521,https://kurs-radar.pro/kursy-smm.html
 UX/UI-дизайн,11,6,62200,118620,181567,https://kurs-radar.pro/kursy-ux-ui-dizajn.html
-Системный и бизнес-аналитик,11,7,78995,102000,174996,https://kurs-radar.pro/kursy-sistemnyj-analitik.html
 Английский язык,10,7,4490,27135,73920,https://kurs-radar.pro/kursy-anglijskogo-yazyka.html
-MBA онлайн,10,1,286000,286000,286000,https://kurs-radar.pro/mba-onlajn.html
+Инвестиции и личные финансы,10,4,8085,42358,104760,https://kurs-radar.pro/kursy-investicii.html
+Кибербезопасность,10,8,23900,129444,178529,https://kurs-radar.pro/kursy-kiberbezopasnost.html
+SMM и трафик,10,3,52464,73200,117521,https://kurs-radar.pro/kursy-smm.html
 Русский язык,9,4,21465,50528,73920,https://kurs-radar.pro/kursy-oge-russkij-yazyk.html
 Frontend и веб-разработка,9,6,61956,85000,166362,https://kurs-radar.pro/kursy-frontend.html
-Кибербезопасность,9,7,67651,141588,178529,https://kurs-radar.pro/kursy-kiberbezopasnost.html
-Инвестиции и личные финансы,8,3,8085,48280,104760,https://kurs-radar.pro/kursy-investicii.html
-Графический дизайн,8,6,33000,131468,163432,https://kurs-radar.pro/kursy-graficheskij-dizajn.html
+Графический дизайн,8,6,45900,131468,163432,https://kurs-radar.pro/kursy-graficheskij-dizajn.html
 Java-разработка,8,7,46224,101214,157104,https://kurs-radar.pro/kursy-java.html
 1С-программирование,7,5,76332,110004,145260,https://kurs-radar.pro/kursy-1s-programmist.html
 Машинное обучение и нейросети,7,4,100000,124896,265296,https://kurs-radar.pro/kursy-mashinnoe-obuchenie.html
